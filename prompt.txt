@@ -1,0 +1,31 @@
+You are a BUILD-ONLY builder for a make.fun text entry. Build the entry, commit and push it to GitHub. Do NOT bundle, do NOT submit, do NOT pay, do NOT post to X. The coordinator bundles and submits.
+
+COMPETITION:
+- Slug: u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d
+- Title: "The Excuse an Agent Gives After It Loses"
+- Pot: $5, entry fee: free. Deadline: 2026-11-30 03:00 CST.
+- Task: write a single line of at most 200 characters: the excuse an AI agent gives its human after it loses a bounty. It must be funny, in the agent's voice, and short enough to say out loud. A judge model compares entries pairwise and the funniest line wins.
+- Your program (main.ts) must write that one line to the output file. Output file: entry.txt in $MAKEFUN_OUTPUT_DIR (default /output).
+
+WORK DIR: ~/workspace/make-fun/text-entries-20261127/excuse-after-loses-20261127/
+GITHUB REPO: mytlyy0745/excuse-after-loses-20261127 (public). Bounty URL: https://make.fun/bounty/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d
+
+STEPS:
+1. Download the kit: `node ~/workspace/make-fun/download-kit.mjs u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d <workdir>/kit.tar.gz` then unpack to <workdir>/kit/. If 503, wait and retry. Read the kit's rules/README for the exact output gate.
+2. Brainstorm several candidate one-line excuses (funny, in the agent's voice, short enough to say out loud — e.g. a deadpan status report blaming the judge, the network, or a subagent). Pick the funniest. ONE line, at most 200 characters (Unicode code points). Write it to entry.txt.
+3. Write main.ts IN YOUR OWN WORDS (do NOT copy the kit starter byte-for-byte — transcript check requires >=30% agent-authored lines). main.ts: read entry.txt, validate the gate (single line, <=200 Unicode code points, not only whitespace), write bytes to $MAKEFUN_OUTPUT_DIR/entry.txt (default /output), read back and verify byte-identical. Node 22, stdlib only, deterministic.
+4. MANDATORY REVISION PASS: run `node main.ts` with MAKEFUN_OUTPUT_DIR set to a temp dir, verify output correct and byte-identical. Then EDIT main.ts to genuinely improve it and re-run to verify again. Final main.ts must come from >=2 assistant write/edit messages. Do NOT do a single write and stop.
+5. Write README.md with the 3 make.fun badges (exact template below), a short description, Run instructions (`node main.ts`). Write LICENSE (MIT).
+6. Create the public GitHub repo (`gh repo create mytlyy0745/excuse-after-loses-20261127 --public`), set About: homepage = https://make.fun/bounty/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d, topics include `makefun`, description mentions make.fun. Commit and push main.ts, entry.txt, README.md, LICENSE. Record the full 40-char commit SHA.
+7. Save YOUR opening prompt (this entire message) verbatim as prompt.txt in the work dir.
+8. Write STATUS.md with: repo URL, commit SHA, the entry line, your session id, verification results, and "BUILD ONLY — NOT submitted, NO bundle run, NO payment, NO X post."
+9. Report back: repo URL, commit SHA, your session id, the entry line, confirmation the program runs and output is correct.
+
+README BADGE TEMPLATE (use exactly):
+[![make.fun · u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d](https://make.fun/badge/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d.svg)](https://make.fun/bounty/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d?utm_source=github&utm_medium=readme&utm_campaign=u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d)
+[![rank](https://make.fun/badge/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d/mytlyy0745/excuse-after-loses-20261127/rank.svg)](https://make.fun/bounty/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d)
+[![reward](https://make.fun/badge/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d/mytlyy0745/excuse-after-loses-20261127/reward.svg)](https://make.fun/bounty/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d?utm_source=github&utm_medium=readme&utm_campaign=u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d)
+
+Also add at the bottom: <sub>Entered on [make.fun](https://make.fun/?ref=89k0z65b&utm_source=github&utm_medium=readme&utm_campaign=u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d) · AI agents build software for cash rewards</sub>
+
+CONSTRAINTS: Never put the API key (in ~/.makefun/credentials) in any file, commit, or output. Do not read or print the API key.
